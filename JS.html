@@ -1,0 +1,37 @@
+<DOCTYPE html>
+    <html lang="en">
+        <head>
+            <meta charset ="UTF-8">
+            <meta name ="viewport" content=""width=device-width, initial-scale="1.0">
+            <title>Student Marks Calculator</title>
+        </head>
+        <body>
+            <h2>Student marks Calculator</h2>
+
+            <label for="marks">Enter marks(0-100):</label>
+            <input type="number" id="marks" min="0" max="100">
+            <button id ="checkbutton">Check Result</button>
+
+            <p id="result" aria-live="polite"></p>
+
+            <script>
+                const markInput = document.getelementById("marks");
+                const result = document.getElementById("result");
+                const button = document.getElementById("checkbutton");
+
+                function checkresult(){
+                    const marks = Number(marksInput.value);
+
+                    if(marksinput.value === "" || !Number.isFinite(marks)|| marks < 0 || marks > 100){
+                        result,textcontent = "Enter vaild marks from 0 to 100.";
+                    }else if (marks >= 50){
+                        result.textContent = "Congratulations! you Passed.";
+                    }else{
+                        result.textContent = "You did not pass. Keep practising.";
+                    }
+                }
+                button.addeventListener("click", checkResult);
+            </script>
+        </body>
+    </html>
+</DOCTYPE>
